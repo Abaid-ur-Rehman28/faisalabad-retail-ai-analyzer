@@ -1,6 +1,6 @@
 Faisalabad Retail Sales and AI Marketing Analyzer
 
-An end-to-end Python data analysis and Generative AI pipeline built to help local neighborhood general stores in Faisalabad, Pakistan optimize inventory and clear slow-moving stock.
+An end-to-end Python data analysis and Generative AI pipeline built to help local general stores in Faisalabad, Pakistan optimize inventory and clear slow-moving stock.
 
 Problem Statement
 
