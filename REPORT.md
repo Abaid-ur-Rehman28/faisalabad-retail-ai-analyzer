@@ -66,7 +66,5 @@ Aj hi apna **Tapal Danedar (950g)** khareedein aur sath payein:
 
 Subah ki energetic karak chai ho ya raat ke khane ke baad green tea — sab ek hi jagah se!
 
-📍 **[Store Name]**, [Neighborhood Area], Faisalabad.
-📞 Order karne ke liye abhi WhatsApp karein: [Insert Phone Number]
 
 #Faisalabad #FaisalabadGrocery #WinterVibes #TapalDanedar #SidrHoney #GroceryDeals #StoreOffers
